@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop Refurbished Devices — Buyback Device</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div>Free insured delivery on orders over $99 &nbsp;·&nbsp; <b>Winter Sale — up to 55% off RRP</b></div>
+    <div>Every device 52-point certified ✓ &nbsp;·&nbsp; 12-month warranty included</div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container">
+    <nav class="nav">
+      <a class="logo" href="index.html"><span class="mark">↺</span><span>Buyback<em>Device</em></span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="listing.html" class="active">Phones</a>
+        <a href="listing.html">Laptops</a>
+        <a href="listing.html">Tablets</a>
+        <a href="listing.html">Watches</a>
+        <a href="listing.html">Accessories</a>
+        <a href="index.html#why">Why Refurbished</a>
+      </div>
+      <div class="nav-right">
+        <label class="searchbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><input type="search" id="searchInput" placeholder="Search devices…"></label>
+        <button class="icon-btn" aria-label="Account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.8 8-6.8s8 2.8 8 6.8"/></svg></button>
+        <button class="icon-btn" aria-label="Cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.7"/><circle cx="17" cy="20" r="1.7"/><path d="M2.5 3.5h2.2l2.5 12h10.6l1.9-8.5H6"/></svg><span class="count">2</span></button>
+        <button class="burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="page-head">
+  <div class="container">
+    <div class="crumb">Home / Shop / All Devices</div>
+    <h1>Certified Refurbished Devices</h1>
+    <p>Every device passes our 52-point certification and ships with a 12-month warranty &amp; 7-day returns.</p>
+  </div>
+</div>
+
+<div class="container">
+  <button class="btn btn-ghost filters-toggle" id="filtersToggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h5M12 7h9M3 12h11M18 12h3M3 17h3M10 17h11"/><circle cx="10" cy="7" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="8" cy="17" r="2"/></svg><span>Show Filters</span></button>
+  <div class="shop-layout">
+    <!-- FILTERS -->
+    <aside class="filters" id="filtersPanel">
+      <h3>Filters <button class="clear" id="clearFilters">Clear all</button></h3>
+
+      <div class="f-group">
+        <h4>Brand</h4>
+        <label class="f-opt"><input type="checkbox" data-filter="brand" value="Apple"> Apple <span class="n">5</span></label>
+        <label class="f-opt"><input type="checkbox" data-filter="brand" value="Samsung"> Samsung <span class="n">3</span></label>
+        <label class="f-opt"><input type="checkbox" data-filter="brand" value="Google"> Google <span class="n">2</span></label>
+        <label class="f-opt"><input type="checkbox" data-filter="brand" value="Dell"> Dell <span class="n">1</span></label>
+        <label class="f-opt"><input type="checkbox" data-filter="brand" value="HP"> HP <span class="n">1</span></label>
+        <label class="f-opt"><input type="checkbox" data-filter="brand" value="Lenovo"> Lenovo <span class="n">1</span></label>
+      </div>
+
+      <div class="f-group">
+        <h4>Price</h4>
+        <label class="f-opt"><input type="checkbox" data-filter="price" value="0-300"> Under $300 <span class="n">3</span></label>
+        <label class="f-opt"><input type="checkbox" data-filter="price" value="300-500"> $300 – $500 <span class="n">5</span></label>
+        <label class="f-opt"><input type="checkbox" data-filter="price" value="500-700"> $500 – $700 <span class="n">3</span></label>
+        <label class="f-opt"><input type="checkbox" data-filter="price" value="700-99999"> Over $700 <span class="n">2</span></label>
+      </div>
+
+      <div class="f-group">
+        <h4>Condition</h4>
+        <label class="f-opt"><input type="checkbox" data-filter="condition" value="Like New"> <span class="swatch" style="background:#22a35a"></span> Like New <span class="n">4</span></label>
+        <label class="f-opt"><input type="checkbox" data-filter="condition" value="Excellent"> <span class="swatch" style="background:#1c5fa8"></span> Excellent <span class="n">6</span></label>
+        <label class="f-opt"><input type="checkbox" data-filter="condition" value="Good"> <span class="swatch" style="background:#c9a227"></span> Good <span class="n">3</span></label>
+      </div>
+
+      <div class="f-group">
+        <h4>Storage</h4>
+        <label class="f-opt"><input type="checkbox" data-filter="storage" value="128GB"> 128GB <span class="n">4</span></label>
+        <label class="f-opt"><input type="checkbox" data-filter="storage" value="256GB"> 256GB <span class="n">4</span></label>
+        <label class="f-opt"><input type="checkbox" data-filter="storage" value="512GB"> 512GB <span class="n">2</span></label>
+        <label class="f-opt"><input type="checkbox" data-filter="storage" value="1TB"> 1TB <span class="n">1</span></label>
+      </div>
+
+      <div class="f-group">
+        <h4>Rating</h4>
+        <label class="f-opt"><input type="checkbox" data-filter="rating" value="4.5"> <span style="color:var(--gold)">★★★★★</span> 4.5 &amp; up <span class="n">12</span></label>
+        <label class="f-opt"><input type="checkbox" data-filter="rating" value="4.0"> <span style="color:var(--gold)">★★★★</span>☆ 4.0 &amp; up <span class="n">13</span></label>
+      </div>
+    </aside>
+
+    <!-- RESULTS -->
+    <div>
+      <div class="toolbar">
+        <div class="count">Showing <b id="resultCount">13</b> certified devices</div>
+        <label class="sort-wrap">Sort by
+          <select id="sortSelect">
+            <option value="popularity">Most Popular</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="newest">Newest Arrivals</option>
+            <option value="discount">Biggest Discount</option>
+          </select>
+        </label>
+      </div>
+      <div class="chips" id="activeChips"></div>
+      <div class="shop-grid" id="shopGrid"></div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="index.html" style="color:#fff"><span class="mark">↺</span><span>Buyback<em style="color:var(--gold)">Device</em></span></a>
+        <p style="margin-top:16px;font-size:14.5px;max-width:300px">Certified refurbished tech that's better for your wallet and the planet. Premium devices, honest grades, full warranty.</p>
+        <div class="pay-row"><span class="pay pay-visa">VISA</span><span class="pay" role="img" aria-label="Mastercard"><svg width="34" height="20" viewBox="0 0 34 20"><circle cx="13" cy="10" r="8" fill="#eb001b"/><circle cx="21" cy="10" r="8" fill="#f79e1b" fill-opacity=".85"/></svg></span><span class="pay pay-amex">AMEX</span><span class="pay pay-paypal"><span style="color:#003087">Pay</span><span style="color:#009cde">Pal</span></span><span class="pay pay-apple"><svg width="13" height="16" viewBox="0 0 384 512" fill="#000" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>Pay</span><span class="pay pay-klarna">Klarna.</span></div>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul><li><a href="listing.html">Phones</a></li><li><a href="listing.html">Laptops</a></li><li><a href="listing.html">Tablets</a></li><li><a href="listing.html">Smartwatches</a></li><li><a href="listing.html">Accessories</a></li><li><a href="listing.html">Clearance Deals</a></li></ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul><li><a href="#">Track My Order</a></li><li><a href="#">Warranty &amp; Returns</a></li><li><a href="#">Condition Guide</a></li><li><a href="#">Delivery Info</a></li><li><a href="#">Contact Us</a></li><li><a href="#">FAQs</a></li></ul>
+      </div>
+      <div>
+        <h4>Get 10% off your first order</h4>
+        <p style="font-size:14.5px">Join 120,000 subscribers for early access to restocks and exclusive refurb deals.</p>
+        <form class="news-box" data-newsletter><input type="email" placeholder="Your email address" required><button type="submit">Join</button></form>
+        <p style="font-size:12.5px;color:#9db8a7;margin-top:10px">One email a week. Unsubscribe anytime.</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Buyback Device Ltd. All rights reserved.</span>
+      <span>Privacy · Terms · Cookies · <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg>Carbon-neutral delivery</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">✓ Added to cart</div>
+<script src="script.js"></script>
+</body>
+</html>

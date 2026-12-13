@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buyback Device — Mobile Views (390px)</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  body{background:radial-gradient(1100px 600px at 85% -5%,#0e5c3f,transparent),linear-gradient(160deg,#07301f,#0b3d2e 55%,#07301f)}
+  .sheet{max-width:1488px;margin:0 auto;padding:52px 8px 48px}
+  .sheet-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:42px;padding:0 6px}
+  .sheet-head h1{color:#fff;font-size:40px;font-weight:800;letter-spacing:-.02em}
+  .sheet-head h1 em{font-style:normal;color:var(--gold)}
+  .sheet-head p{color:#b9d4c2;font-size:16px;margin-top:10px;max-width:620px}
+  .sheet-meta{text-align:right;color:#b9d4c2;font-size:13.5px;line-height:1.9}
+  .sheet-meta b{color:#fff;font-size:15px}
+  .phone-row{display:flex;gap:36px;flex-wrap:wrap;justify-content:center}
+  .phone{width:414px}
+  .phone .shell{background:#101613;border-radius:52px;padding:11px;box-shadow:0 30px 60px rgba(0,0,0,.45);position:relative}
+  .phone .shell::before{content:"";position:absolute;top:23px;left:50%;transform:translateX(-50%);width:96px;height:24px;border-radius:99px;background:#101613;z-index:2}
+  .phone .viewport{width:390px;height:800px;overflow:hidden;border-radius:42px;background:#07301f}
+  .phone iframe{width:390px;height:800px;border:none;display:block;background:#fff;transform:translateY(34px)}
+  .phone b{display:block;color:#fff;font-size:17px;margin-top:16px;text-align:center}
+  .phone span{display:block;color:#b9d4c2;font-size:13px;text-align:center;margin-top:3px}
+  .sheet-foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#9db8a7;font-size:13.5px;margin-top:44px;padding:0 6px}
+  .sheet-foot b{color:#fff}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="sheet-head">
+    <div>
+      <a class="logo" href="index.html" style="color:#fff;margin-bottom:18px"><span class="mark">↺</span><span>Buyback<em style="color:var(--gold)">Device</em></span></a>
+      <h1>Mobile views — <em>390px, fully responsive</em></h1>
+      <p>The live pages rendered at true phone width. Nothing is hidden or stripped out: hero, deals, filters, gallery, condition report and trust elements all survive the small screen.</p>
+    </div>
+    <div class="sheet-meta">
+      <b>Buyback Device · Contest 2807943</b><br>
+      Viewport · 390 × 800<br>
+      Breakpoints · 1020 / 820 / 520px<br>
+      Tap targets · 44px minimum
+    </div>
+  </div>
+
+  <div class="phone-row">
+    <div class="phone">
+      <div class="shell"><div class="viewport"><iframe src="index.html?shot=1" title="Homepage — mobile view"></iframe></div></div>
+      <b>Homepage</b><span>Hero stacks, deal-of-the-week card follows, trust strip in 2×2</span>
+    </div>
+    <div class="phone">
+      <div class="shell"><div class="viewport"><iframe src="product.html?shot=1" title="Product detail — mobile view"></iframe></div></div>
+      <b>Product Detail</b><span>Gallery first, buy box and full condition report scroll below</span>
+    </div>
+    <div class="phone">
+      <div class="shell"><div class="viewport"><iframe src="listing.html?shot=1" title="Product listing — mobile view"></iframe></div></div>
+      <b>Product Listing</b><span>Filters collapse behind a toggle · single-column results</span>
+    </div>
+  </div>
+
+  <div class="sheet-foot">
+    <span><b>Buyback Device</b> — mobile responsive views · same design system, every breakpoint</span>
+    <span>Desktop designs on the main presentation board</span>
+  </div>
+
+</div>
+</body>
+</html>
